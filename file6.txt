@@ -1,0 +1,6 @@
+this is file6 for exp4
+
+
+we add some text without deleting existing text
+
+Feture work
